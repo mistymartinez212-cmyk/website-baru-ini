@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact - Peta Creative</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Tombol kembali ke Home -->
+  <a href="index.html" class="back-home">← Back to Home</a>
+
+  <div class="contact-container fade-section visible">
+    <h1 class="highlight">Let’s Build Something Great</h1>
+    <p>Start your project with us today!</p>
+
+    <form class="contact-form" id="contactForm" onsubmit="event.preventDefault(); sendEmail();">
+      <input type="text" id="name" placeholder="Nama" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <textarea id="message" placeholder="Pesan" required></textarea>
+
+      <div class="button-group">
+        <button type="submit" class="btn">Kirim via Email</button>
+        <a href="https://wa.me/6285156897268" class="btn-outline">Chat via WhatsApp</a>
+      </div>
+    </form>
+
+    <div class="toast" id="toast">Pesan berhasil dikirim ✅</div>
+  </div>
+
+  <!-- WAJIB: EmailJS SDK -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+  <script>
+    (function () {
+      emailjs.init("dA8HAYiqqLfpMPpg-");
+    })();
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
